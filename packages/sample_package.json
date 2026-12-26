@@ -1,0 +1,18 @@
+{
+  "name": "sample_package",
+  "repo": "github:Lumina-hc/sample_package",
+  "ref": "v0.1.0",
+  "version": "0.1.0",
+  "description": "A minimal photon test package.",
+  "license": "Apache-2.0",
+  "authors": [
+    "LuminaLang"
+  ],
+  "commit": "ee3c0b12eb48770bc9700d5edbe409ed871781aa",
+  "tags": [
+    "sample",
+    "example",
+    "minimal"
+  ]
+}
+

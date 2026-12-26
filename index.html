@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>photon-index — LuminaLang packages</title>
+<style>
+:root {
+  --bg: #ffffff;
+  --panel: #f3f3f3;
+  --text: #1b1b1b;
+  --muted: #5f5f5f;
+  --line: #e1e1e1;
+  --accent: #0067b8;
+  --accent-soft: #e5f1fb;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1b1b1b;
+    --panel: #242424;
+    --text: #f2f2f2;
+    --muted: #a6a6a6;
+    --line: #343434;
+    --accent: #4cc2ff;
+    --accent-soft: #10344a;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 15px/1.55 "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+header {
+  border-bottom: 1px solid var(--line);
+  padding: 28px 32px 22px;
+}
+.wrap { max-width: 1040px; margin: 0 auto; }
+h1 {
+  font-size: 26px;
+  font-weight: 600;
+  margin: 0 0 6px;
+  letter-spacing: -0.01em;
+}
+h1 span { color: var(--accent); }
+.sub { color: var(--muted); margin: 0; font-size: 14px; }
+.sub a { color: var(--accent); text-decoration: none; }
+.sub a:hover { text-decoration: underline; }
+main { padding: 24px 32px 64px; }
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+input[type="search"] {
+  flex: 1 1 260px;
+  min-width: 200px;
+  padding: 9px 12px;
+  font: inherit;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  outline: none;
+}
+input[type="search"]:focus { border-color: var(--accent); background: var(--bg); }
+button {
+  font: inherit;
+  padding: 9px 16px;
+  color: var(--bg);
+  background: var(--accent);
+  border: 0;
+  border-radius: 2px;
+  cursor: pointer;
+}
+button:hover { filter: brightness(1.08); }
+.meta { color: var(--muted); font-size: 13px; margin-left: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+th, td {
+  text-align: left;
+  padding: 11px 12px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+th {
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+}
+tbody tr:hover { background: var(--accent-soft); }
+td.name { font-weight: 600; white-space: nowrap; }
+td.ver { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.desc { color: var(--text); }
+.tag {
+  display: inline-block;
+  margin: 0 6px 4px 0;
+  padding: 1px 7px;
+  font-size: 11px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: 2px;
+}
+code {
+  font-family: "Cascadia Code", Consolas, "SFMono-Regular", monospace;
+  font-size: 13px;
+  background: var(--panel);
+  padding: 2px 6px;
+  border-radius: 2px;
+}
+pre {
+  margin: 18px 0 0;
+  padding: 14px 16px;
+  background: var(--panel);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 2px 2px 0;
+  overflow-x: auto;
+  font-family: "Cascadia Code", Consolas, "SFMono-Regular", monospace;
+  font-size: 13px;
+  line-height: 1.6;
+}
+pre .c { color: var(--muted); }
+.empty { padding: 28px 0; color: var(--muted); }
+footer {
+  border-top: 1px solid var(--line);
+  padding: 18px 32px;
+  color: var(--muted);
+  font-size: 13px;
+}
+footer a { color: var(--accent); text-decoration: none; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>photon<span>-index</span></h1>
+    <p class="sub">The static package registry for <a href="https://github.com/Lumina-hc/LuminaLang">LuminaLang</a>. Every entry is a file in this repository, reviewed by pull request. No server, no account, no cost.</p>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="bar">
+      <input id="q" type="search" placeholder="Search name, tag or description" autocomplete="off">
+      <button id="reload" type="button">Refresh</button>
+      <span class="meta" id="meta">loading index</span>
+    </div>
+    <table>
+      <thead>
+        <tr><th>Package</th><th>Version</th><th>Description</th><th>Tags</th></tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p class="empty" id="empty" hidden>No package matches that query.</p>
+    <pre><span class="c"># install one by name</span>
+pho search json
+pho add geometry
+pho update</pre>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <a href="https://github.com/Lumina-hc/photon-index">Source</a> &middot;
+    <a href="schema.json">schema.json</a> &middot;
+    <a href="index.json">index.json</a> &middot;
+    Apache-2.0
+  </div>
+</footer>
+<script>
+(function () {
+  var rows = document.getElementById('rows');
+  var empty = document.getElementById('empty');
+  var meta = document.getElementById('meta');
+  var q = document.getElementById('q');
+  var all = [];
+
+  function cell(text, cls) {
+    var td = document.createElement('td');
+    td.textContent = text;
+    if (cls) td.className = cls;
+    return td;
+  }
+
+  function render() {
+    var needle = q.value.trim().toLowerCase();
+    var hits = all.filter(function (e) {
+      if (!needle) return true;
+      var hay = [e.name, e.description, (e.tags || []).join(' ')].join(' ').toLowerCase();
+      return hay.indexOf(needle) !== -1;
+    });
+    rows.textContent = '';
+    empty.hidden = hits.length !== 0;
+    hits.forEach(function (e) {
+      var tr = document.createElement('tr');
+      tr.appendChild(cell(e.name, 'name'));
+      tr.appendChild(cell(e.version || '-', 'ver'));
+      tr.appendChild(cell(e.description || '', 'desc'));
+      var tags = document.createElement('td');
+      (e.tags || []).forEach(function (t) {
+        var s = document.createElement('span');
+        s.className = 'tag';
+        s.textContent = t;
+        tags.appendChild(s);
+      });
+      tr.appendChild(tags);
+      rows.appendChild(tr);
+    });
+    meta.textContent = hits.length + ' of ' + all.length + ' package(s)';
+  }
+
+  function load() {
+    meta.textContent = 'loading index';
+    fetch('index.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (idx) {
+        all = (idx.packages || []).slice().sort(function (a, b) { return a.name < b.name ? -1 : 1; });
+        if (idx.updated_at) {
+          meta.textContent = all.length + ' package(s), updated ' + idx.updated_at.replace('T', ' ').replace('Z', ' UTC');
+        }
+        render();
+      })
+      .catch(function (err) {
+        meta.textContent = 'failed to load index.json (' + err.message + ')';
+      });
+  }
+
+  q.addEventListener('input', render);
+  document.getElementById('reload').addEventListener('click', load);
+  load();
+})();
+</script>
+</body>
+</html>

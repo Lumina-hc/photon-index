@@ -1,0 +1,18 @@
+{
+  "name": "dotenv",
+  "repo": "github:Lumina-hc/dotenv",
+  "ref": "v0.1.0",
+  "version": "0.1.0",
+  "description": "Parse and load .env files into a map for LuminaLang: quotes, escapes, export prefix and inline comments.",
+  "tags": [
+    "dotenv",
+    "env",
+    "config",
+    "parser"
+  ],
+  "license": "Apache-2.0",
+  "authors": [
+    "Lumina-hc"
+  ],
+  "commit": "267b8519b2b9dfbc60c3f7a11e42b300620d8a9a"
+}

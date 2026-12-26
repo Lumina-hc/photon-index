@@ -1,0 +1,18 @@
+{
+  "name": "semver",
+  "repo": "github:Lumina-hc/semver",
+  "ref": "v0.1.0",
+  "version": "0.1.0",
+  "description": "Semantic Versioning (SemVer) for LuminaLang: parse, validate, compare, bump and match version ranges.",
+  "tags": [
+    "semver",
+    "version",
+    "compare",
+    "range"
+  ],
+  "license": "Apache-2.0",
+  "authors": [
+    "Lumina-hc"
+  ],
+  "commit": "d39033ef646a31959f71ef6b62427046fb7885b7"
+}

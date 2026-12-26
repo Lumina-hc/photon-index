@@ -1,0 +1,130 @@
+{
+  "updated_at": "2026-12-26T05:14:23Z",
+  "packages": [
+    {
+      "name": "dotenv",
+      "repo": "github:Lumina-hc/dotenv",
+      "ref": "v0.1.0",
+      "version": "0.1.0",
+      "description": "Parse and load .env files into a map for LuminaLang: quotes, escapes, export prefix and inline comments.",
+      "tags": [
+        "dotenv",
+        "env",
+        "config",
+        "parser"
+      ],
+      "license": "Apache-2.0",
+      "authors": [
+        "Lumina-hc"
+      ],
+      "commit": "267b8519b2b9dfbc60c3f7a11e42b300620d8a9a"
+    },
+    {
+      "name": "path",
+      "repo": "github:Lumina-hc/path",
+      "ref": "v0.1.0",
+      "version": "0.1.0",
+      "description": "Path utilities for LuminaLang: normalize, join, split, basename, dirname, ext, stem.",
+      "tags": [
+        "path",
+        "filesystem",
+        "string",
+        "utility"
+      ],
+      "license": "Apache-2.0",
+      "authors": [
+        "Lumina-hc"
+      ],
+      "commit": "d036a337d1094f9aaad4487072b9d55bf6c92734"
+    },
+    {
+      "name": "sample_package",
+      "repo": "github:Lumina-hc/sample_package",
+      "ref": "v0.1.0",
+      "version": "0.1.0",
+      "description": "A minimal photon test package.",
+      "tags": [
+        "sample",
+        "example",
+        "minimal"
+      ],
+      "license": "Apache-2.0",
+      "authors": [
+        "LuminaLang"
+      ],
+      "commit": "ee3c0b12eb48770bc9700d5edbe409ed871781aa"
+    },
+    {
+      "name": "semver",
+      "repo": "github:Lumina-hc/semver",
+      "ref": "v0.1.0",
+      "version": "0.1.0",
+      "description": "Semantic Versioning (SemVer) for LuminaLang: parse, validate, compare, bump and match version ranges.",
+      "tags": [
+        "semver",
+        "version",
+        "compare",
+        "range"
+      ],
+      "license": "Apache-2.0",
+      "authors": [
+        "Lumina-hc"
+      ],
+      "commit": "d39033ef646a31959f71ef6b62427046fb7885b7"
+    },
+    {
+      "name": "template",
+      "repo": "github:Lumina-hc/template",
+      "ref": "v0.1.0",
+      "version": "0.1.0",
+      "description": "Tiny brace template renderer for LuminaLang: {key} placeholders backed by a map, with {{ and }} escapes.",
+      "tags": [
+        "template",
+        "string",
+        "render",
+        "format"
+      ],
+      "license": "Apache-2.0",
+      "authors": [
+        "Lumina-hc"
+      ],
+      "commit": "c5de9b82665036fb77fe04cdae3b74d5f3ffd86d"
+    },
+    {
+      "name": "url",
+      "repo": "github:Lumina-hc/url",
+      "ref": "v0.1.0",
+      "version": "0.1.0",
+      "description": "URL percent-encoding and query-string utilities for LuminaLang: escape, unescape, parse_query, build_query.",
+      "tags": [
+        "url",
+        "query",
+        "encoding",
+        "http"
+      ],
+      "license": "Apache-2.0",
+      "authors": [
+        "Lumina-hc"
+      ],
+      "commit": "2af2b2c8f998a7ca5c18bc8fe110fdbe3b1785be"
+    },
+    {
+      "name": "uuid",
+      "repo": "github:Lumina-hc/uuid",
+      "ref": "v0.1.0",
+      "version": "0.1.0",
+      "description": "Random identifiers for LuminaLang: RFC 4122 version 4 UUIDs, short base36 ids and UUID validation.",
+      "tags": [
+        "uuid",
+        "id",
+        "random",
+        "identifier"
+      ],
+      "license": "Apache-2.0",
+      "authors": [
+        "Lumina-hc"
+      ],
+      "commit": "55f58f86f956eafa9d2f93ae3a08286067b641aa"
+    }
+  ]
+}

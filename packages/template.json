@@ -1,0 +1,18 @@
+{
+  "name": "template",
+  "repo": "github:Lumina-hc/template",
+  "ref": "v0.1.0",
+  "version": "0.1.0",
+  "description": "Tiny brace template renderer for LuminaLang: {key} placeholders backed by a map, with {{ and }} escapes.",
+  "tags": [
+    "template",
+    "string",
+    "render",
+    "format"
+  ],
+  "license": "Apache-2.0",
+  "authors": [
+    "Lumina-hc"
+  ],
+  "commit": "c5de9b82665036fb77fe04cdae3b74d5f3ffd86d"
+}

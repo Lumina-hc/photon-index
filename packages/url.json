@@ -1,0 +1,18 @@
+{
+  "name": "url",
+  "repo": "github:Lumina-hc/url",
+  "ref": "v0.1.0",
+  "version": "0.1.0",
+  "description": "URL percent-encoding and query-string utilities for LuminaLang: escape, unescape, parse_query, build_query.",
+  "tags": [
+    "url",
+    "query",
+    "encoding",
+    "http"
+  ],
+  "license": "Apache-2.0",
+  "authors": [
+    "Lumina-hc"
+  ],
+  "commit": "2af2b2c8f998a7ca5c18bc8fe110fdbe3b1785be"
+}

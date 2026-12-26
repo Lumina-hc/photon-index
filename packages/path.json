@@ -1,0 +1,18 @@
+{
+  "name": "path",
+  "repo": "github:Lumina-hc/path",
+  "ref": "v0.1.0",
+  "version": "0.1.0",
+  "description": "Path utilities for LuminaLang: normalize, join, split, basename, dirname, ext, stem.",
+  "tags": [
+    "path",
+    "filesystem",
+    "string",
+    "utility"
+  ],
+  "license": "Apache-2.0",
+  "authors": [
+    "Lumina-hc"
+  ],
+  "commit": "d036a337d1094f9aaad4487072b9d55bf6c92734"
+}
