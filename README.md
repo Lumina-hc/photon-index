@@ -9,10 +9,10 @@ The package registry for [LuminaLang](https://github.com/Lumina-hc/LuminaLang)'s
 
 Browse it at **<https://lumina-hc.github.io/photon-index/>**.
 
-Registered packages: `path` (paths), `semver` (version comparison and ranges),
-`template` ({key} templates), `dotenv` (.env parser), `url` (percent-encoding
-and query strings), `uuid` (v4 UUIDs and short ids), and `sample_package`
-(registry smoke test).
+Registered packages: `path` (paths), `json` (query, inspect and build JSON),
+`semver` (version comparison and ranges), `template` ({key} templates),
+`dotenv` (.env parser), `url` (percent-encoding and query strings), `uuid` (v4
+UUIDs and short ids), and `sample_package` (registry smoke test).
 
 The whole registry is this repository. No server, no database, no bill:
 `index.json` and `packages/*.json` are plain static files, mirrored for free by
