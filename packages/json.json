@@ -1,0 +1,19 @@
+{
+  "name": "json",
+  "repo": "github:Lumina-hc/json",
+  "ref": "v0.1.0",
+  "version": "0.1.0",
+  "description": "JSON toolkit for LuminaLang: validate, query by path, inspect objects and arrays, build and pretty-print JSON.",
+  "tags": [
+    "json",
+    "parser",
+    "config",
+    "string",
+    "utility"
+  ],
+  "license": "Apache-2.0",
+  "authors": [
+    "Lumina-hc"
+  ],
+  "commit": "5d5722d9b190847d5502d520dbd9a095c547bf52"
+}
